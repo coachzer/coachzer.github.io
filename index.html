@@ -12,7 +12,7 @@
 @font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(assets/fonts/AlegreyaSans-Medium.woff2)}
 @font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(assets/fonts/AlegreyaSans-Bold.woff2)}
 @font-face{font-family:"Alegreya Sans";font-weight:800;font-display:swap;src:url(assets/fonts/AlegreyaSans-ExtraBold.woff2)}
-:root{--ink:#1c2321;--soft:#56605c;--wood:#96451f;--line:#dcdfdd;--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1);--ease-draw:cubic-bezier(0.645,0.045,0.355,1);--dur-fade:200ms;--dur-draw:400ms;--dur-main:600ms}
+:root{--ink:#1c2321;--soft:#56605c;--wood:#96451f;--line:#dcdfdd;--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-draw:cubic-bezier(0.645,0.045,0.355,1);--dur-fade:200ms;--dur-draw:400ms;--dur-main:600ms}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--ink);font:400 1.1875rem/1.5 "Alegreya Sans","Gill Sans","Trebuchet MS",sans-serif;font-variant-numeric:lining-nums}
@@ -60,32 +60,32 @@ footer a{font-size:1.4rem;font-weight:500}
  .papers li{grid-template-columns:1fr}
  .links a,.go a{display:inline-block;padding:4px 0}
 }
-@media(prefers-reduced-motion:no-preference){
+@media screen and (prefers-reduced-motion:no-preference){
  .phd-dots{animation:phd-grow 1.8s linear infinite}
  .pre:not(.in) .lifted{transform-box:view-box;transform-origin:354px 136px;transform:rotate(-10deg) translate(-66px,12px)}
  .pre.in .lifted{transform-box:view-box;transform-origin:354px 136px;animation:lift-settle var(--dur-main) var(--ease-out) 100ms both}
  .pre:not(.in) .piece-shadow{opacity:0}
  .pre.in .piece-shadow{animation:shadow-in var(--dur-fade) var(--ease-out) 350ms both}
- .pre:not(.in) .trace{stroke-dasharray:1;stroke-dashoffset:1}
- .pre.in .trace{stroke-dasharray:1;animation:draw-path var(--dur-main) var(--ease-draw) var(--d,0ms) both}
+ .pre:not(.in) .trace{stroke-dasharray:1.02;stroke-dashoffset:1.02}
+ .pre.in .trace{stroke-dasharray:1.02;animation:draw-path var(--dur-main) var(--ease-draw) var(--d,0ms) both}
  .trace-b{--d:0ms}
  .trace-a{--d:80ms}
- .pre:not(.in) .link{stroke-dasharray:1;stroke-dashoffset:1}
- .pre.in .link{stroke-dasharray:1;animation:draw-path var(--dur-draw) var(--ease-draw) var(--d,0ms) both}
+ .pre:not(.in) .link{stroke-dasharray:1.02;stroke-dashoffset:1.02}
+ .pre.in .link{stroke-dasharray:1.02;animation:draw-path var(--dur-draw) var(--ease-draw) var(--d,0ms) both}
  .pre:not(.in) .link-cand{opacity:0}
  .pre.in .link-cand{animation:fade-in var(--dur-fade) var(--ease-out) 420ms both}
- .pre:not(.in) .ribbon{opacity:0;transform:translateX(-8px);transform-box:fill-box}
- .pre.in .ribbon{transform-box:fill-box;animation:ribbon-in var(--dur-draw) var(--ease-out) var(--d,0ms) both}
+ .pre:not(.in) .ribbon{opacity:0;transform:translateX(-8px)}
+ .pre.in .ribbon{animation:ribbon-in var(--dur-draw) var(--ease-out) var(--d,0ms) both}
  .pre:not(.in) .node{opacity:0}
  .pre.in .node{animation:fade-in var(--dur-fade) var(--ease-out) both}
  @keyframes phd-grow{from{stroke-dashoffset:0}to{stroke-dashoffset:-10}}
- @keyframes draw-path{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+ @keyframes draw-path{from{stroke-dashoffset:1.02}to{stroke-dashoffset:0}}
  @keyframes fade-in{from{opacity:0}to{opacity:1}}
  @keyframes shadow-in{from{opacity:0}to{opacity:.16}}
  @keyframes lift-settle{from{transform:rotate(-10deg) translate(-66px,12px)}to{transform:rotate(0deg) translate(0,0)}}
  @keyframes ribbon-in{from{opacity:0;transform:translateX(-8px)}to{opacity:.5;transform:translateX(0)}}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.phd-dots{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -407,20 +407,20 @@ footer a{font-size:1.4rem;font-weight:500}
 <p class="go"><a href="https://coachzer.github.io/images/MSc_Thesis_2025_NikolaKovacevic.pdf">MSc thesis</a></p>
 </article>
 <article>
-<svg data-reveal viewBox="0 0 480 260" role="img" aria-label="Illustrative flow diagram of wood waste from sources through treatment to uses"><path class="ribbon s1" style="--d:0ms" d="M40.0 12.0C133.0 12.0 133.0 16.0 226.0 16.0V60.0C133.0 60.0 133.0 56.0 40.0 56.0Z" fill="#5b2a14" opacity=".5"/>
-<path class="ribbon s1" style="--d:25ms" d="M40.0 56.0C133.0 56.0 133.0 152.0 226.0 152.0V170.0C133.0 170.0 133.0 74.0 40.0 74.0Z" fill="#5b2a14" opacity=".5"/>
-<path class="ribbon s1" style="--d:50ms" d="M40.0 90.0C133.0 90.0 133.0 60.0 226.0 60.0V88.0C133.0 88.0 133.0 118.0 40.0 118.0Z" fill="#96451f" opacity=".5"/>
-<path class="ribbon s1" style="--d:75ms" d="M40.0 118.0C133.0 118.0 133.0 170.0 226.0 170.0V186.0C133.0 186.0 133.0 134.0 40.0 134.0Z" fill="#96451f" opacity=".5"/>
-<path class="ribbon s1" style="--d:100ms" d="M40.0 150.0C133.0 150.0 133.0 88.0 226.0 88.0V102.0C133.0 102.0 133.0 164.0 40.0 164.0Z" fill="#c07b48" opacity=".5"/>
-<path class="ribbon s1" style="--d:125ms" d="M40.0 164.0C133.0 164.0 133.0 186.0 226.0 186.0V206.0C133.0 206.0 133.0 184.0 40.0 184.0Z" fill="#c07b48" opacity=".5"/>
-<path class="ribbon s1" style="--d:150ms" d="M40.0 200.0C133.0 200.0 133.0 102.0 226.0 102.0V112.0C133.0 112.0 133.0 210.0 40.0 210.0Z" fill="#d9b493" opacity=".5"/>
-<path class="ribbon s1" style="--d:175ms" d="M40.0 210.0C133.0 210.0 133.0 206.0 226.0 206.0V218.0C133.0 218.0 133.0 222.0 40.0 222.0Z" fill="#d9b493" opacity=".5"/>
-<path class="ribbon s2" style="--d:280ms" d="M238.0 16.0C339.0 16.0 339.0 8.0 440.0 8.0V60.0C339.0 60.0 339.0 68.0 238.0 68.0Z" fill="#96451f" opacity=".5"/>
-<path class="ribbon s2" style="--d:305ms" d="M238.0 68.0C339.0 68.0 339.0 106.0 440.0 106.0V134.0C339.0 134.0 339.0 96.0 238.0 96.0Z" fill="#96451f" opacity=".5"/>
-<path class="ribbon s2" style="--d:330ms" d="M238.0 96.0C339.0 96.0 339.0 186.0 440.0 186.0V202.0C339.0 202.0 339.0 112.0 238.0 112.0Z" fill="#96451f" opacity=".5"/>
-<path class="ribbon s2" style="--d:355ms" d="M238.0 152.0C339.0 152.0 339.0 60.0 440.0 60.0V78.0C339.0 78.0 339.0 170.0 238.0 170.0Z" fill="#c07b48" opacity=".5"/>
-<path class="ribbon s2" style="--d:380ms" d="M238.0 170.0C339.0 170.0 339.0 134.0 440.0 134.0V158.0C339.0 158.0 339.0 194.0 238.0 194.0Z" fill="#c07b48" opacity=".5"/>
-<path class="ribbon s2" style="--d:405ms" d="M238.0 194.0C339.0 194.0 339.0 202.0 440.0 202.0V226.0C339.0 226.0 339.0 218.0 238.0 218.0Z" fill="#c07b48" opacity=".5"/>
+<svg data-reveal viewBox="0 0 480 260" role="img" aria-label="Illustrative flow diagram of wood waste from sources through treatment to uses"><path class="ribbon" style="--d:0ms" d="M40.0 12.0C133.0 12.0 133.0 16.0 226.0 16.0V60.0C133.0 60.0 133.0 56.0 40.0 56.0Z" fill="#5b2a14" opacity=".5"/>
+<path class="ribbon" style="--d:25ms" d="M40.0 56.0C133.0 56.0 133.0 152.0 226.0 152.0V170.0C133.0 170.0 133.0 74.0 40.0 74.0Z" fill="#5b2a14" opacity=".5"/>
+<path class="ribbon" style="--d:50ms" d="M40.0 90.0C133.0 90.0 133.0 60.0 226.0 60.0V88.0C133.0 88.0 133.0 118.0 40.0 118.0Z" fill="#96451f" opacity=".5"/>
+<path class="ribbon" style="--d:75ms" d="M40.0 118.0C133.0 118.0 133.0 170.0 226.0 170.0V186.0C133.0 186.0 133.0 134.0 40.0 134.0Z" fill="#96451f" opacity=".5"/>
+<path class="ribbon" style="--d:100ms" d="M40.0 150.0C133.0 150.0 133.0 88.0 226.0 88.0V102.0C133.0 102.0 133.0 164.0 40.0 164.0Z" fill="#c07b48" opacity=".5"/>
+<path class="ribbon" style="--d:125ms" d="M40.0 164.0C133.0 164.0 133.0 186.0 226.0 186.0V206.0C133.0 206.0 133.0 184.0 40.0 184.0Z" fill="#c07b48" opacity=".5"/>
+<path class="ribbon" style="--d:150ms" d="M40.0 200.0C133.0 200.0 133.0 102.0 226.0 102.0V112.0C133.0 112.0 133.0 210.0 40.0 210.0Z" fill="#d9b493" opacity=".5"/>
+<path class="ribbon" style="--d:175ms" d="M40.0 210.0C133.0 210.0 133.0 206.0 226.0 206.0V218.0C133.0 218.0 133.0 222.0 40.0 222.0Z" fill="#d9b493" opacity=".5"/>
+<path class="ribbon" style="--d:280ms" d="M238.0 16.0C339.0 16.0 339.0 8.0 440.0 8.0V60.0C339.0 60.0 339.0 68.0 238.0 68.0Z" fill="#96451f" opacity=".5"/>
+<path class="ribbon" style="--d:305ms" d="M238.0 68.0C339.0 68.0 339.0 106.0 440.0 106.0V134.0C339.0 134.0 339.0 96.0 238.0 96.0Z" fill="#96451f" opacity=".5"/>
+<path class="ribbon" style="--d:330ms" d="M238.0 96.0C339.0 96.0 339.0 186.0 440.0 186.0V202.0C339.0 202.0 339.0 112.0 238.0 112.0Z" fill="#96451f" opacity=".5"/>
+<path class="ribbon" style="--d:355ms" d="M238.0 152.0C339.0 152.0 339.0 60.0 440.0 60.0V78.0C339.0 78.0 339.0 170.0 238.0 170.0Z" fill="#c07b48" opacity=".5"/>
+<path class="ribbon" style="--d:380ms" d="M238.0 170.0C339.0 170.0 339.0 134.0 440.0 134.0V158.0C339.0 158.0 339.0 194.0 238.0 194.0Z" fill="#c07b48" opacity=".5"/>
+<path class="ribbon" style="--d:405ms" d="M238.0 194.0C339.0 194.0 339.0 202.0 440.0 202.0V226.0C339.0 226.0 339.0 218.0 238.0 218.0Z" fill="#c07b48" opacity=".5"/>
 <rect class="node" x="28" y="12.0" width="12" height="62" fill="#1c2321"/>
 <rect class="node" x="28" y="90.0" width="12" height="44" fill="#1c2321"/>
 <rect class="node" x="28" y="150.0" width="12" height="34" fill="#1c2321"/>
