@@ -60,7 +60,9 @@ footer a{font-size:1.4rem;font-weight:500}
  .papers li{grid-template-columns:1fr}
  .links a,.go a{display:inline-block;padding:4px 0}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.phd-dots{animation:phd-grow 1.8s linear infinite}
+@keyframes phd-grow{from{stroke-dashoffset:0}to{stroke-dashoffset:-10}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.phd-dots{animation:none}}
 </style>
 </head>
 <body>
@@ -189,7 +191,7 @@ footer a{font-size:1.4rem;font-weight:500}
 <path d="M448 278H626" stroke="#96451f" stroke-width="4"/>
 <text class="lb" style="fill:#96451f" x="645" y="269">PhD Computer Science, expected 2029</text>
 <path d="M645 278H759" stroke="#96451f" stroke-width="4"/>
-<path d="M764 278H1016" stroke="#96451f" stroke-width="4" stroke-dasharray="4 6"/>
+<path class="phd-dots" d="M764 278H1016" stroke="#96451f" stroke-width="4" stroke-dasharray="4 6"/>
 <text class="lb" style="fill:#1c2321" x="448" y="317">Technical Worker</text>
 <path d="M448 326H626" stroke="#1c2321" stroke-width="4"/>
 <text class="lb" style="fill:#1c2321" x="645" y="317">Teaching &amp; Research Assistant</text>
@@ -303,7 +305,7 @@ footer a{font-size:1.4rem;font-weight:500}
 <path d="M158 238V331" stroke="#96451f" stroke-width="4"/>
 <text class="lb" style="fill:#96451f" x="180" y="250">MSc Data Science</text>
 <path d="M158 341V401" stroke="#96451f" stroke-width="4"/>
-<path d="M158 405V535" stroke="#96451f" stroke-width="4" stroke-dasharray="4 6"/>
+<path class="phd-dots" d="M158 405V535" stroke="#96451f" stroke-width="4" stroke-dasharray="4 6"/>
 <text class="lb" style="fill:#96451f" x="180" y="352">PhD Computer Science,</text>
 <text class="lb" style="fill:#96451f" x="180" y="369">expected 2029</text>
 <path d="M168 238V331" stroke="#1c2321" stroke-width="4"/>
